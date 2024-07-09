@@ -6,4 +6,4 @@ This project still in a primary develop and the objectives are to be able to emu
 - Bullet motion
 - Collision motion
 - Astros motion
-The user will be able to set features as space conditions like size, gravity, time. And bodies with their owns features and movements. Everything set up in a script lenguage,  
+The user will be able to set features as space conditions like size, gravity, time. And bodies with their owns features and movements. Everything set up in a script lenguage.
